@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "main": {
+      "type": "faceseek-widget",
+      "settings": {
+        "heading": "Where do my photos show up?",
+        "widget": "both"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
